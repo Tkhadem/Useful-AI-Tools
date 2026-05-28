@@ -42,6 +42,7 @@ None of the tools listed here are affiliated (always check the links to ensure t
 
 ### Images 📸
 - [Ideogram](https://ideogram.ai): Optimizes your prompts for image creation. Has a free version, but keep in mind that others can see the images you generate. I used the free version, and the cool thing is that it shows you the prompts, so, you to learn a bit about prompt engineering and how to write a beeter prompt too!
+- [LandscapioAI](https://www.landscapioai.com/): Helpful for quickly turning outdoor space ideas into landscape design concepts and visuals, especially when you need options before planning a garden or yard update.
 
 
 ### Career 👔
