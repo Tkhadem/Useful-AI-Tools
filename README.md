@@ -60,3 +60,7 @@ None of the tools listed here are affiliated (always check the links to ensure t
 Not sure what AI tools are available for the category you need? Explore all the AI tools across different categories on [GenAI Works](https://genai.works/applications), and feel free to add the ones you like with the features that helped you here.
 
 
+
+
+### AI Workspaces
+- [GPTGeminiGrok.AI](https://trygrokai.asia/): A browser workspace that brings GPT, Gemini, Grok, Claude, and AI image workflows into one place. It can reduce context switching when comparing model outputs or moving between chat and image tasks. Submitted by the maker.
