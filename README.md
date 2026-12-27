@@ -16,6 +16,7 @@ None of the tools listed here are affiliated (always check the links to ensure t
 ### Content creation for beginners:🖋️
 - [Canva](https://www.canva.com/): Ideal for creating images and carousels. I love that they integrated their tool with LottieFiles.
 - [ContentShake](https://www.semrush.com/apps/contentshake/)  Not free, but perfect for writing articles (use only on the text and ignore the AI-generated images as they're totally irrelavnet). I used their $100 plan for two months. It was expensive for me, but if you can afford it, give it a shot.
+- [Sofia](https://www.sofia-post.com/en): Send a photo in WhatsApp to draft captions and schedule approved posts for multiple social networks.
 
 
 
